@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alondra's 20th - SSHHH!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div id="envelope-loader" class="envelope-loader">
+        <div class="curtain top-curtain"></div>
+        <div class="curtain bottom-curtain"></div>
+        <div class="loader-messagebox">
+            <p class="shhh-text">SHHH!</p>
+            <p class="shhh-subtext">It's a surprise...</p>
+        </div>
+    </div>
+
+
+    <main class="ticket-container">
+        
+        <img src="images/alondra-sticker.png" alt="Alondra" class="floating-sticker sticker-alondra">
+        <img src="images/cat-sticker.png" alt="Kitty" class="floating-sticker sticker-cat">
+        <div class="punch-hole"></div>
+
+        <header class="header">
+            <p class="blink warning-red">TOP SECRET / SHHHH / SURPRISE</p>
+            <p class="date-issued">DEC 28 — 2025</p>
+        </header>
+
+        <hr class="dashed-line">
+
+        <section class="title-section">
+            <p class="label">EVENT</p>
+            <h1 class="floating-title">ALONDRA'S<br>20TH BIRTHDAY</h1>
+            <p class="subtitle">THE DINNER PARTY</p>
+        </section>
+
+        <hr class="dashed-line">
+
+        <section class="details-grid">
+            <div class="detail-item">
+                <span class="label">LOCATION</span>
+                <span class="value">OLD VENICE</span>
+                <span class="sub-value">2910 Cañon St, San Diego, CA</span>
+            </div>
+            
+            <div class="detail-item">
+                <span class="label">ARRIVAL</span>
+                <span class="value">7:30 PM</span>
+                <span class="sub-value">Don't be late</span>
+            </div>
+
+            <div class="detail-item">
+                <span class="label">TABLE</span>
+                <span class="value">PATIO</span>
+            </div>
+
+            <div class="detail-item">
+                <span class="label">GUESTS</span>
+                <span class="value accent-pink">VIP ONLY</span>
+            </div>
+        </section>
+
+        <hr class="dashed-line">
+
+        <div class="countdown-box">
+            <p class="timer-label">TIME UNTIL SURPRISE:</p>
+            <div id="countdown" class="timer-numbers">00:00:00:00</div>
+        </div>
+
+        <div class="actions">
+            <a href="https://www.google.com/maps/search/?api=1&query=Old+Venice+Restaurant+San+Diego" target="_blank" class="btn primary">
+                GET DIRECTIONS
+            </a>
+            <a href="sms:+16198515761?&body=I'm%20in%20for%20Alondra's%20bday!" class="btn secondary">
+                CONFIRM RSVP
+            </a>
+        </div>
+
+        <footer class="barcode-section">
+            <p class="admit-one accent-pink">ADMIT ONE</p>
+            <div class="barcode"></div>
+            <p class="serial">NO_POSTING_UNTIL_8PM</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
